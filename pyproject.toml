@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "menubar-buddy"
+version = "1.0.0"
+description = "A little stick figure who runs, rides, and farts rainbows across your macOS menu bar."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Mikey"}]
+keywords = ["macos", "menubar", "fun", "animation", "rumps", "pyobjc"]
+dependencies = ["rumps>=0.4.0", "pyobjc-core>=10.0", "pyobjc-framework-Cocoa>=10.0"]
+
+[project.scripts]
+menubar-buddy = "menubar_buddy.app:main"
+
+[tool.setuptools]
+packages = ["menubar_buddy"]
