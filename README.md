@@ -1,5 +1,7 @@
 # Menubar Buddy
 
+![Menubar Buddy running, riding a bike, and farting rainbows across the menu bar](assets/demo.gif)
+
 A little stick figure who lives in your macOS menu bar. He runs back and forth in the
 empty space up there, waving his arms — and every so often he stops to do something
 ridiculous: a cartwheel, a moonwalk, a little dance, a running slide. He rides a bike.
